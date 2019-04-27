@@ -1,0 +1,1 @@
+shapes contains hard coded geojson shapes of some local authority districts, that we're interested in. First of all Magdeburg ;-)
