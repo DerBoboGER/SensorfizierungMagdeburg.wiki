@@ -1,1 +1,1 @@
-In luftdatenJS we get last readings of luftdatren.info and convert that json into mapbox friendly geojson.
+In luftdatenJS.js we get last readings of luftdatren.info and convert that json into mapbox friendly geojson.
